@@ -34,6 +34,5 @@ int main() {
     int sum1 = sum_of_a(n);
     cout << "================  Using STL ================" << endl;
     cout << "Sum of the " << n << " elements is: " << sum1 << endl;
-
     return 0;
 }
